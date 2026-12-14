@@ -36,9 +36,9 @@
     let y;
 
     let scheduleData = [
-        { "Class": "Beginner Sat", "Day of Week": "Saturday", "Time (PT)": "11:00 AM - 12:30 PM", "Dates": "4/11 - 6/21"},
-        { "Class": "Beginner Sun", "Day of Week": "Sunday", "Time (PT)": "11:00 AM - 12:30 PM", "Dates": "4/12 - 6/21"},
-        { "Class": "Intermediate Sun", "Day of Week": "Sunday", "Time (PT)": "3:00 PM - 4:30 PM", "Dates": "4/12 - 6/21"}
+        { "Class": "Beginner Sat", "Day of Week": "Saturday", "Time (EST)": "8:00 PM - 9:00 PM", "Dates": "12/19 - 2/27"},
+        { "Class": "Beginner Sun", "Day of Week": "Sunday", "Time (EST)": "8:00 PM - 9:00 PM", "Dates": "12/20 - 2/28"},
+        { "Class": "Intermediate Sun", "Day of Week": "Sunday", "Time (EST)": "8:30 PM - 9:30 PM", "Dates": "12/20 - 2/28"}
     ]
     
     // let topicsData = [
@@ -49,16 +49,16 @@
     // ]
 
     let topicsData = [
-    { "Week": "1", "Beginner": "Divisibility/Multiples/Factors", "Intermediate": "Divisibility/Multiples/Factors" },
-    { "Week": "2", "Beginner": "GCD&LCM/Notation/Remainder Thrm", "Intermediate": "GCD&LCM/Notation/Remainder Thrm" },
-    { "Week": "3", "Beginner": "Basic Lemmas (modulo)/Proofs of Divisibility Rules", "Intermediate": "Basic Lemmas (modulo)/Proofs of Divisibility Rules + Mods" },
-    { "Week": "4", "Beginner": "Mods + Review", "Intermediate": "Primes, Euler’s Totient, Fermat’s Little Thrm" },
-    { "Week": "5", "Beginner": "Review", "Intermediate": "Review" },
-    { "Week": "6", "Beginner": "Permutations/Combinations", "Intermediate": "Permutations/Combinations + Committees/Casework/Complementary Counting" },
-    { "Week": "7", "Beginner": "Permutations/Combinations", "Intermediate": "Permutations/Combinations + Committees/Casework/Complementary Counting" },
-    { "Week": "8", "Beginner": "Venn Diagrams/PIE", "Intermediate": "Venn Diagrams/PIE + Advanced Probability" },
-    { "Week": "9", "Beginner": "Advanced Probability", "Intermediate": "Expected Value/More complicated probability" },
-    { "Week": "10", "Beginner": "Review", "Intermediate": "Review" }
+    { "Week": "1", "Beginner": "Ratios, Rates & Absolute Value", "Intermediate": "Absolute Value, Rates, Exponents & Radicals" },
+    { "Week": "2", "Beginner": "Work through PSET A + PSET B in class", "Intermediate": "Systems of Equations" },
+    { "Week": "3", "Beginner": "Inequalities", "Intermediate": "Inequalities & AM-GM" },
+    { "Week": "4", "Beginner": "Polynomials & Quadratic Equations", "Intermediate": "Quadratics & Quadratic Inequalities" },
+    { "Week": "5", "Beginner": "Review (Lessons 1-4)", "Intermediate": "Review (Lessons 1-4)" },
+    { "Week": "6", "Beginner": "Functions & Extrema", "Intermediate": "Functions & Extrema" },
+    { "Week": "7", "Beginner": "Vieta's & Special Factorizations", "Intermediate": "Graphing & Vieta's" },
+    { "Week": "8", "Beginner": "Arithmetic & Geometric Sequences", "Intermediate": "Sequences, Series & Telescoping" },
+    { "Week": "9", "Beginner": "Working Backward & Logic", "Intermediate": "Working Backward, Logs & Logic" },
+    { "Week": "10", "Beginner": "Review (Lessons 5-8)", "Intermediate": "Review (Lessons 5-8)" }
 ];
     onMount(() => {
         if (windowWidth && windowWidth < 700) {
@@ -92,7 +92,7 @@
 <Heading text="Summary" size={2.5} textColor="#1B9AAA" />
 <div style="margin-left: 10vw; margin-right: 10vw;">
     <PanelBox>
-        <p style="font-size: 1.5em; text-align: center;"><strong>Mustang Math Classes</strong> prepare students for <strong>math competitions</strong> through four terms: Algebra, Geometry, Combinatorics/Number Theory, and Problem Solving. Our current <a href="#classDetails"><strong>Discrete term</strong></a> runs for <strong>10 weeks</strong>, with one session per week. Each session consists of 90-minute Zoom classes with 5-15 students and 2 instructors.</p>  
+        <p style="font-size: 1.5em; text-align: center;"><strong>Mustang Math Classes</strong> prepare students for <strong>math competitions</strong> through four terms: Algebra, Geometry, Combinatorics/Number Theory, and Problem Solving. Our current <a href="#classDetails"><strong>Algebra term</strong></a> runs for <strong>10 weeks</strong>, with one session per week. Each session consists of 90-minute Zoom classes with 5-15 students and 2 instructors.</p>  
         <p style="font-size: 1.5em; text-align: center;">The program fee is <strong>$100</strong> for all 10 sessions, with financial aid available upon request. As a nonprofit, we charge for our classes to fund our tournaments while promoting student commitment.</p> 
     </PanelBox>
 </div> 
@@ -128,11 +128,11 @@
 <br /> -->
 
 
-<Heading text="Discrete Class Details" size={2} textColor="#1B9AAA" />
+<Heading text="Algebra Class Details" size={2} textColor="#1B9AAA" />
 <div id="classDetails" style="margin-left: 10vw; margin-right: 10vw;">
     <PanelBox>
         <p style="font-size: 1.5em; text-align: center;">
-            Our 10-week <strong>Discrete class</strong> is strong preparation for math competitions. Each week, instructors teach key concepts that students practice through homework. Completing all homework earns students a <strong>certificate of completion</strong> and a $10 gift card.        </p>
+            Our 10-week <strong>Algebra class</strong> is strong preparation for math competitions. Each week, instructors teach key concepts that students practice through homework. Completing all homework earns students a <strong>certificate of completion</strong> and a $10 gift card.        </p>
         
         <ul style="font-size: 1.5em; text-align: center; list-style: none; padding: 0;">
             <li><strong>Beginner</strong> (AMC 8 - Little to no competition experience)</li>
@@ -142,7 +142,7 @@
             Each week will focus on problems from a different topic: Week 1 on Algebra, Week 2 on Geometry, Week 3 on Counting, and Week 4 on Number Theory.
         </p> -->
         <p style="font-size: 2em; text-align: center;">
-            Click to view the <a href="https://link.mustangmath.com/ClassReg"><strong>registration form</strong></a>.
+            Click to view the <a href="https://forms.gle/5yqHFKXRXLXvnTr37"><strong>registration form</strong></a>.
         </p>
 <p style = "font-size: 1.5em; text-align:center;"> 
 Students can also request feedback on their homework submitted through google classroom. Sample class material and sample feedback. Instructors will provide both <strong>group and one-on-one guidance</strong> on specific problems during problem solving sessions.
