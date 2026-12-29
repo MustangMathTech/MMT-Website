@@ -16,13 +16,11 @@
 <style>
   .panel-box {
     background-color: #ffffff;
-    box-shadow: 5px 10px 10px rgb(0, 0, 0, 0.1);
-    opacity: 0.8;
-    transition: 0.5s;
+    box-shadow: 5px 10px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.5s;
   }
 
   .panel-box:hover {
     background-color: #ecf7f0;
-    opacity: 1;
   }
 </style>
