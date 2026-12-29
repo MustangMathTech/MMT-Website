@@ -7,7 +7,7 @@ const sponsorTiers = [
 			{
 				url: "sponsors/stallion/nontrivial.png",
 				alt: "Non-Trivial",
-				link: "https://nntrvl.org/MMT",
+				link: "https://www.non-trivial.org/",
 			},
 		],
 	},
